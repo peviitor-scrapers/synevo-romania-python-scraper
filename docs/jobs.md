@@ -14,7 +14,7 @@
 
 ## Current Job Listings (10)
 
-_Generated: 2026-12-04T12:30:23.637196+00:00_
+_Generated: 2026-12-04T14:19:47.178506+00:00_
 
 ### Asistent medical generalist: recoltare probe
 
