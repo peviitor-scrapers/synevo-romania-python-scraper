@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-05T15:12:27.190631+00:00",
+  "validatedAt": "2026-12-06T15:14:42.447246+00:00",
   "source": "ANAF",
   "brand": "SYNEVO",
   "anaf": {
@@ -76,9 +76,9 @@
     "career": [
       "https://www.synevo.ro/cariere"
     ],
-    "lastScraped": "2026-12-04",
+    "lastScraped": "2026-12-05",
     "scraperFile": "https://github.com/peviitor-scrapers/synevo-romania-python-scraper/actions/workflows/scrape.yml",
-    "_version_": 1883655614282858496,
+    "_version_": 1883749532129296384,
     "_root_": "06479639"
   },
   "summary": {
