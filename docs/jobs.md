@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, STR SG. CONSTANTIN GHERCU, NR.1A, CLADIREA THE BRIDGE 2, ET.1 |
 | Website | [https://www.synevo.ro](https://www.synevo.ro) |
 | Careers | [https://www.synevo.ro/cariere](https://www.synevo.ro/cariere) |
-| Last Scraped | 2026-12-06 |
+| Last Scraped | 2026-12-07 |
 
-## Current Job Listings (10)
+## Current Job Listings (11)
 
-_Generated: 2026-12-06T15:14:51.984785+00:00_
+_Generated: 2026-12-07T18:26:39.026825+00:00_
 
 ### Asistent medical generalist: recoltare probe
 
@@ -82,6 +82,13 @@ _Generated: 2026-12-06T15:14:51.984785+00:00_
 ### Reprezentant Medical Promovare
 
 - **URL:** [https://www.synevo.ro/cariere/reprezentant-medical-promovare/](https://www.synevo.ro/cariere/reprezentant-medical-promovare/)
+- **Work Mode:** on-site
+- **Location:** București
+- **Status:** scraped
+
+### Key Account Manager Corporate
+
+- **URL:** [https://www.synevo.ro/cariere/key-account-manager-corporate/](https://www.synevo.ro/cariere/key-account-manager-corporate/)
 - **Work Mode:** on-site
 - **Location:** București
 - **Status:** scraped
