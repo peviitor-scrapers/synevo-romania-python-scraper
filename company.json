@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-19T11:29:16.857527+00:00",
+  "validatedAt": "2026-12-20T11:38:16.942385+00:00",
   "source": "ANAF",
   "brand": "SYNEVO",
   "anaf": {
@@ -71,7 +71,9 @@
       "localitate: Bucureşti Sectorul 6",
       "adresa: România, Bucureşti, Bucureşti Sectorul 6, SG. CONSTANTIN GHERCU, 1A, 1, CLADIREA THE BRIDGE 2"
     ],
-    "_version_": 1883874077986258944,
+    "blocked": "no",
+    "noscraper": "no",
+    "_version_": 1885004263864664070,
     "_root_": "6479639"
   },
   "summary": {
