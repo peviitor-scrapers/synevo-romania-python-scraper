@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, STR SG. CONSTANTIN GHERCU, NR.1A, CLADIREA THE BRIDGE 2, ET.1 |
 | Website | [https://www.synevo.ro](https://www.synevo.ro) |
 | Careers | [https://www.synevo.ro/cariere](https://www.synevo.ro/cariere) |
-| Last Scraped | 2026-12-31 |
+| Last Scraped | 2027-01-01 |
 
 ## Current Job Listings (5)
 
-_Generated: 2026-12-31T13:53:43.680337+00:00_
+_Generated: 2027-01-01T14:30:30.641055+00:00_
 
 ### Asistent medical generalist: recoltare probe
 
